@@ -1,0 +1,1 @@
+You can take these components and use them in your repository, but please give me some credit and [use link to this repository](https://github.com/karelhala/karelhala.github.io)
