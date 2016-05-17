@@ -1,4 +1,4 @@
-- Components and their usage
+- Components and their usage(Components)
   - [Contacts](Contacts)
   - [Basic graph](Basic-graph)
   - [Work Tile](Work-Tile)
